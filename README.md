@@ -95,6 +95,8 @@ pequenos ocupa o viewport; em desktop aparece dentro de uma moldura de telemóve
 
 ### Produção de conteúdos
 
+O [guia de produção de novela vertical](docs/tvibox-guia-producao-vertical.md) reúne o contexto do TVI BOX, o método de realização, os percursos Veo/Wan/importação e a checklist de publicação.
+
 ```bash
 npm run tvibox:seed                                   # séries/episódios/argumentos → Supabase
 npm run tvibox:animatic -- --frames <dir> --out <dir> # animatics 9:16 a partir de key frames (ffmpeg)
